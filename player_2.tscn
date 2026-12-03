@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bwg31q5axuvm4"]
+
+[ext_resource type="Script" uid="uid://crq6404tsvnw7" path="res://player_2.gd" id="1_wkcja"]
+
+[node name="Player2" type="Area2D" unique_id=1392731234]
+script = ExtResource("1_wkcja")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1468967600]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=374364371]
