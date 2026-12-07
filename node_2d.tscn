@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://coa6r73tftjj7"]
+
+[node name="Node2D" type="Node2D" unique_id=932193456]
+[ext_resource type="Texture2D" uid="uid://b186apat4cg8t" path="res://53247227-ffcd-425a-8e9c-18a33d0ca331.png" id="1_wtcfe"]
+
+[node name="Glass Bridge" type="Node2D" unique_id=1442340976]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=406500741]
+position = Vector2(12.999023, 178.49976)
+scale = Vector2(13.660288, 14.073326)
+texture = ExtResource("1_wtcfe")

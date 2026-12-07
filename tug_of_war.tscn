@@ -1,5 +1,23 @@
 [gd_scene format=3 uid="uid://cgx3it1qwpafa"]
 
-[ext_resource type="PackedScene" uid="uid://cgx3it1qwpafa" path="res://tug_of_war.tscn" id="1_7wbym"]
+[ext_resource type="Script" uid="uid://dq4w12lpxtedn" path="res://tug_of_war.gd" id="1_7wbym"]
+[ext_resource type="Texture2D" uid="uid://wgeblyd5qyjs" path="res://bf685bc2-bf6d-4c38-8c27-324f5223e5f2.png" id="2_rjxyt"]
+[ext_resource type="Texture2D" uid="uid://b7mhhvc42lo45" path="res://74bd8337-51e4-4478-9c74-4baa7976b0a1.png" id="3_hspvn"]
+[ext_resource type="PackedScene" uid="uid://c1eppoww8hjv" path="res://player_3.tscn" id="4_e6hnd"]
 
-[node name="Tug Of War" unique_id=326502525 instance=ExtResource("1_7wbym")]
+[node name="Tug Of War" type="Node2D" unique_id=326502525 groups=["Player"]]
+scale = Vector2(1, 1.0051808)
+script = ExtResource("1_7wbym")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2125749975]
+position = Vector2(573.1, 320.3392)
+scale = Vector2(0.6998804, 0.69564956)
+texture = ExtResource("2_rjxyt")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1844823337]
+position = Vector2(747.00006, 343.2218)
+scale = Vector2(0.36646235, 0.48044702)
+texture = ExtResource("3_hspvn")
+
+[node name="Player3" parent="." unique_id=1062907239 instance=ExtResource("4_e6hnd")]
+position = Vector2(-257, 28.850533)
