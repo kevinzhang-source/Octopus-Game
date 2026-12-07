@@ -1,10 +1,15 @@
 [gd_scene format=3 uid="uid://coa6r73tftjj7"]
 
 [ext_resource type="Texture2D" uid="uid://b186apat4cg8t" path="res://53247227-ffcd-425a-8e9c-18a33d0ca331.png" id="1_wtcfe"]
+[ext_resource type="PackedScene" uid="uid://bwg31q5axuvm4" path="res://player_2.tscn" id="2_0e48y"]
 
 [node name="Glass Bridge" type="Node2D" unique_id=1442340976]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=406500741]
-position = Vector2(12.999023, 178.49976)
-scale = Vector2(13.660288, 14.073326)
+position = Vector2(1.000454, 4.749609)
+scale = Vector2(13.660289, 14.088737)
 texture = ExtResource("1_wtcfe")
+
+[node name="Player2" parent="." unique_id=1392731234 instance=ExtResource("2_0e48y")]
+position = Vector2(-8933, -305)
+scale = Vector2(35, 35)

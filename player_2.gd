@@ -15,7 +15,10 @@ func _process(delta: float) -> void:
 	var direction := Vector2(0, 0)
 	direction.x = Input.get_axis("Move_Left", "Move_Right")
 	direction.y = Input.get_axis("Move_Front", "Move_Back")
-	
+	if Input.action_press("Jump_Left(Glass Bridge)"):
+		position=Vector2(,)
+	elif Input.action_press("Jump_Right"):
+		position=Vector2(,)
 	if direction.length() > 1.0:
 		direction = direction.normalized()
 		
