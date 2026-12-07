@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://c1eppoww8hjv"]
+
+[ext_resource type="Texture2D" uid="uid://cxts8v2yrdm3d" path="res://39b563bf-89d1-488f-9522-1dad8f8f968c.png" id="1_0e4s8"]
+[ext_resource type="Script" uid="uid://chlu6c0pvw76s" path="res://player_3.gd" id="1_mi273"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e6hnd"]
+size = Vector2(884.397, 943.2197)
+
+[node name="Player3" type="Area2D" unique_id=1062907239]
+script = ExtResource("1_mi273")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1183773204]
+position = Vector2(567, 284)
+scale = Vector2(0.14032254, 0.17981067)
+texture = ExtResource("1_0e4s8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1027812556]
+position = Vector2(565.9496, 289.80048)
+scale = Vector2(0.14032254, 0.17981067)
+shape = SubResource("RectangleShape2D_e6hnd")
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=2065422079]
+offset_left = 389.0
+offset_top = 118.0
+offset_right = 750.0
+offset_bottom = 193.0
