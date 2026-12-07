@@ -1,4 +1,4 @@
-extends Area2D
+extends Node2D
 
 var max_speed := 700
 var min_speed := 700
