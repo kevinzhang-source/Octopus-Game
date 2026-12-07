@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://cgx3it1qwpafa"]
+
+[ext_resource type="PackedScene" uid="uid://cgx3it1qwpafa" path="res://tug_of_war.tscn" id="1_7wbym"]
+
+[node name="Tug Of War" unique_id=326502525 instance=ExtResource("1_7wbym")]

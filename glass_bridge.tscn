@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://d35pfw3u65hle"]
+
+[ext_resource type="PackedScene" uid="uid://coa6r73tftjj7" path="res://node_2d.tscn" id="1_ry72s"]
+
+[node name="Glass Bridge" unique_id=1442340976 instance=ExtResource("1_ry72s")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=406500741]
+position = Vector2(0, 0)
+scale = Vector2(0.6, 0.618)

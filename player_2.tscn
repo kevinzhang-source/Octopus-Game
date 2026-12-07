@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bwg31q5axuvm4"]
+
+[ext_resource type="PackedScene" uid="uid://bwg31q5axuvm4" path="res://player_2.tscn" id="1_wkcja"]
+
+[node name="Player2" unique_id=1392731234 instance=ExtResource("1_wkcja")]
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" parent="." index="0" unique_id=1468967600]
+position = Vector2(0, 0)
+metadata/_edit_lock_ = true
+
+[node name="Sprite2D" parent="." index="1" unique_id=374364371]
+position = Vector2(0, 0)
+metadata/_edit_lock_ = true
