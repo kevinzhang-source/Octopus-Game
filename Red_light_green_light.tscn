@@ -8,7 +8,7 @@
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_im1pj"]
 normal = Vector2(0, 1)
-distance = 116.0
+distance = 300.0
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_hq2p2"]
 normal = Vector2(0.98871547, 0.14980537)
@@ -43,10 +43,11 @@ texture = ExtResource("4_6s5en")
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=581517767]
 
 [node name="Wall_end" type="CollisionShape2D" parent="StaticBody2D" unique_id=1473692646]
+position = Vector2(169, -186)
 shape = SubResource("WorldBoundaryShape2D_im1pj")
 
 [node name="Wall_left" type="CollisionShape2D" parent="StaticBody2D" unique_id=366003181]
-position = Vector2(34, 254)
+position = Vector2(32, 258)
 shape = SubResource("WorldBoundaryShape2D_hq2p2")
 
 [node name="Wall_right" type="CollisionShape2D" parent="StaticBody2D" unique_id=1393342218]

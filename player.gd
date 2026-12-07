@@ -1,7 +1,7 @@
 extends Node2D
 
-var max_speed := 700
-var min_speed := 700
+var max_speed := 100
+var min_speed := 100
 var velocity := Vector2(0, 0)
 var steering_factor := 3.0
 
