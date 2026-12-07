@@ -28,8 +28,8 @@ metadata/_edit_lock_ = true
 
 [node name="Player" type="Sprite2D" parent="." unique_id=1956453691]
 z_index = 1
-position = Vector2(585.99994, 599.99994)
-scale = Vector2(0.1, 0.1)
+position = Vector2(565.99994, 616.69995)
+scale = Vector2(0.067741975, 0.07365926)
 texture = ExtResource("3_hq2p2")
 script = ExtResource("4_im1pj")
 
