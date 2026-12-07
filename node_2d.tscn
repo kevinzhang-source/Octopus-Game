@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://c4xifaydeg2y8"]
+
+[ext_resource type="Texture2D" uid="uid://qxfpw84fnwxa" path="res://7a8383bc-740e-455f-b207-f48a614d453b.png" id="1_wtcfe"]
+
+[node name="Finish Stage" type="Node2D" unique_id=317501101]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1422655831]
+position = Vector2(577, 325.25)
+scale = Vector2(0.68301433, 0.6955367)
+texture = ExtResource("1_wtcfe")
