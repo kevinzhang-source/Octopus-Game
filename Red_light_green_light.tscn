@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://cxts8v2yrdm3d" path="res://39b563bf-89d1-488f-9522-1dad8f8f968c.png" id="3_hq2p2"]
 [ext_resource type="Texture2D" uid="uid://busm4qap7rta8" path="res://dbbd2ea6-1982-4129-9aa3-10492da0b559-Photoroom.png" id="4_6s5en"]
 [ext_resource type="Script" uid="uid://ddgkffobiib0h" path="res://player.gd" id="4_im1pj"]
+[ext_resource type="Script" uid="uid://dga8ipwc7jeqi" path="res://finishline.gd" id="6_hq2p2"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_im1pj"]
 normal = Vector2(0, 1)
@@ -53,3 +54,10 @@ shape = SubResource("WorldBoundaryShape2D_hq2p2")
 [node name="Wall_right" type="CollisionShape2D" parent="StaticBody2D" unique_id=1393342218]
 position = Vector2(1108, 168)
 shape = SubResource("WorldBoundaryShape2D_6s5en")
+
+[node name="finishline" type="Area2D" parent="." unique_id=874404688]
+script = ExtResource("6_hq2p2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="finishline" unique_id=364799986]
+
+[connection signal="area_entered" from="finishline" to="finishline" method="_on_area_entered"]
