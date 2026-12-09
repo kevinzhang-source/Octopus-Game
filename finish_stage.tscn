@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c4xifaydeg2y8"]
 
 [ext_resource type="Texture2D" uid="uid://qxfpw84fnwxa" path="res://7a8383bc-740e-455f-b207-f48a614d453b.png" id="1_wtcfe"]
+[ext_resource type="PackedScene" uid="uid://6rgws4ubw3xi" path="res://player_4.tscn" id="2_0e48y"]
 
 [node name="Finish Stage" type="Node2D" unique_id=317501101]
 
@@ -8,3 +9,6 @@
 position = Vector2(577, 325.25)
 scale = Vector2(0.68301433, 0.6955367)
 texture = ExtResource("1_wtcfe")
+
+[node name="Player 4" parent="." unique_id=1460601013 instance=ExtResource("2_0e48y")]
+position = Vector2(68, 138)

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://todeh1k46uhp"]
 
-[node name="RigidBody2D" type="RigidBody2D" unique_id=1968847953]
+[node name="Player" type="RigidBody2D" unique_id=1968847953]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1562180832]
 
