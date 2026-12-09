@@ -2,14 +2,12 @@
 
 [ext_resource type="Script" uid="uid://dt4g1i4rqdnlt" path="res://Red_light_green_light.gd" id="1_b1m5k"]
 [ext_resource type="Texture2D" uid="uid://b3j20lvpa0a7v" path="res://d3f2786f-1a11-4a80-aba1-c7fa5e168221.png" id="2_im1pj"]
-[ext_resource type="Texture2D" uid="uid://cxts8v2yrdm3d" path="res://39b563bf-89d1-488f-9522-1dad8f8f968c.png" id="3_hq2p2"]
 [ext_resource type="Texture2D" uid="uid://busm4qap7rta8" path="res://dbbd2ea6-1982-4129-9aa3-10492da0b559-Photoroom.png" id="4_6s5en"]
-[ext_resource type="Script" uid="uid://ddgkffobiib0h" path="res://player.gd" id="4_im1pj"]
-[ext_resource type="Script" uid="uid://dga8ipwc7jeqi" path="res://finishline.gd" id="6_hq2p2"]
+[ext_resource type="PackedScene" uid="uid://todeh1k46uhp" path="res://player.tscn" id="4_b1m5k"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_im1pj"]
 normal = Vector2(0, 1)
-distance = 300.0
+distance = 116.0
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_hq2p2"]
 normal = Vector2(0.98871547, 0.14980537)
@@ -17,6 +15,9 @@ distance = 2.2339919
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_6s5en"]
 normal = Vector2(-0.98994946, 0.14142136)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_sjbvo"]
+distance = -650.0
 
 [node name="Background" type="Node2D" unique_id=1810771759]
 script = ExtResource("1_b1m5k")
@@ -27,13 +28,6 @@ scale = Vector2(0.6889951, 0.68969166)
 texture = ExtResource("2_im1pj")
 metadata/_edit_lock_ = true
 
-[node name="Player" type="Sprite2D" parent="." unique_id=1956453691]
-z_index = 1
-position = Vector2(565.99994, 616.69995)
-scale = Vector2(0.067741975, 0.07365926)
-texture = ExtResource("3_hq2p2")
-script = ExtResource("4_im1pj")
-
 [node name="Light" type="Sprite2D" parent="." unique_id=90883248]
 
 [node name="Girl" type="Sprite2D" parent="." unique_id=2078222714]
@@ -41,23 +35,22 @@ position = Vector2(570, 82)
 scale = Vector2(0.175, 0.175)
 texture = ExtResource("4_6s5en")
 
+[node name="Player2" parent="." unique_id=1968847953 instance=ExtResource("4_b1m5k")]
+position = Vector2(570, 82)
+scale = Vector2(0.175, 0.175)
+
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=581517767]
 
 [node name="Wall_end" type="CollisionShape2D" parent="StaticBody2D" unique_id=1473692646]
-position = Vector2(169, -186)
 shape = SubResource("WorldBoundaryShape2D_im1pj")
 
 [node name="Wall_left" type="CollisionShape2D" parent="StaticBody2D" unique_id=366003181]
-position = Vector2(32, 258)
+position = Vector2(34, 254)
 shape = SubResource("WorldBoundaryShape2D_hq2p2")
 
 [node name="Wall_right" type="CollisionShape2D" parent="StaticBody2D" unique_id=1393342218]
 position = Vector2(1108, 168)
 shape = SubResource("WorldBoundaryShape2D_6s5en")
 
-[node name="finishline" type="Area2D" parent="." unique_id=874404688]
-script = ExtResource("6_hq2p2")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="finishline" unique_id=364799986]
-
-[connection signal="area_entered" from="finishline" to="finishline" method="_on_area_entered"]
+[node name="Wall_beginning" type="CollisionShape2D" parent="StaticBody2D" unique_id=744347696]
+shape = SubResource("WorldBoundaryShape2D_sjbvo")
