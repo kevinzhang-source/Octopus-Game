@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://ddkqkau0rxtd8"]
+
+[ext_resource type="Texture2D" uid="uid://qxfpw84fnwxa" path="res://7a8383bc-740e-455f-b207-f48a614d453b.png" id="1_kcypa"]
+[ext_resource type="PackedScene" uid="uid://6rgws4ubw3xi" path="res://player_4.tscn" id="2_3lx7i"]
+
+[node name="Finish Stage" type="Node2D" unique_id=263733180]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1712100145]
+position = Vector2(572, 321.25)
+scale = Vector2(0.6818182, 0.6785335)
+texture = ExtResource("1_kcypa")
+
+[node name="Player 4" parent="." unique_id=1460601013 instance=ExtResource("2_3lx7i")]
+position = Vector2(57, 142)
