@@ -1,6 +1,6 @@
 extends Node2D
 
-var max_speed := 50
+var max_speed := 60
 var min_speed := 50
 var velocity := Vector2(0, 0)
 var steering_factor := 3.0
