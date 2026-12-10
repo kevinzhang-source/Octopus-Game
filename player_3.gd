@@ -8,7 +8,7 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	set_progress(progress - 8.0 * delta)
+	set_progress(progress - 10.0 * delta)
 	if Input.is_action_just_pressed("Pull"):
 		set_progress(progress + 2)
 
