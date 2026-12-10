@@ -1,8 +1,7 @@
-extends Node2D
+extends RigidBody2D
 
-var max_speed := 50
-var min_speed := 50
-var velocity := Vector2(0, 0)
+var max_speed := 700
+var min_speed := 700
 var steering_factor := 3.0
 
 # Called when the node enters the scene tree for the first time.
@@ -21,7 +20,5 @@ func _process(delta: float) -> void:
 		direction = direction.normalized()
 		
 	var desired_velocity := max_speed * direction
-	var steering := desired_velocity - velocity
-	velocity += steering * steering_factor * delta
-	position += velocity * delta
-	
+	var steering := desired_velocity - linear_velocity
+	linear_velocity += steering * steering_factor * delta

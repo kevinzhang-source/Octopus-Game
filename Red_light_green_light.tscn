@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dt4g1i4rqdnlt" path="res://Red_light_green_light.gd" id="1_b1m5k"]
 [ext_resource type="Texture2D" uid="uid://b3j20lvpa0a7v" path="res://d3f2786f-1a11-4a80-aba1-c7fa5e168221.png" id="2_im1pj"]
 [ext_resource type="Texture2D" uid="uid://busm4qap7rta8" path="res://dbbd2ea6-1982-4129-9aa3-10492da0b559-Photoroom.png" id="4_6s5en"]
+[ext_resource type="PackedScene" uid="uid://todeh1k46uhp" path="res://player.tscn" id="5_im1pj"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_im1pj"]
 normal = Vector2(0, 1)
@@ -34,7 +35,8 @@ position = Vector2(570, 82)
 scale = Vector2(0.175, 0.175)
 texture = ExtResource("4_6s5en")
 
-[node name="Player" type="RigidBody2D" parent="." unique_id=1422632616]
+[node name="Area2D" parent="." unique_id=838024508 instance=ExtResource("5_im1pj")]
+position = Vector2(619, 610)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=581517767]
 
