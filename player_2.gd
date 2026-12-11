@@ -9,9 +9,11 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	pass
-	#if Input.action_press("Jump_Left(Glass Bridge)"):
+	if Input.is_action_just_pressed("Jump_Left(Glass Bridge)"):
+		if randi_range(0,1)==1:
+			queue_free()
 		#position=Vector2(,)
-	#elif Input.action_press("Jump_Right"):
+	elif Input.is_action_just_pressed("Jump_Right"):
+		pass
 		#position=Vector2(,)
 	
