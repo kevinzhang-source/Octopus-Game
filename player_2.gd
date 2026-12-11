@@ -17,6 +17,11 @@ func _process(delta: float) -> void:
 			var next_panels=left_panels[next_tile]
 			position=next_panels.position
 	elif Input.is_action_just_pressed("Jump_Right"):
+		if randi_range(0,1)==1:
+			queue_free()
+		else:
+			var next_panels=left_panels[next_tile]
+			position=next_panels.position
 		pass
 		#position=Vector2(,)
 	
