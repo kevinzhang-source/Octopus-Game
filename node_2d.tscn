@@ -7,85 +7,71 @@
 [node name="Glass Bridge" type="Node2D" unique_id=1442340976]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=406500741]
-position = Vector2(-65, 124)
+position = Vector2(14, 102)
 scale = Vector2(13.660289, 14.088737)
 texture = ExtResource("1_0e48y")
 
-[node name="Area2D" type="Area2D" parent="." unique_id=755352976]
+[node name="Player2" parent="." unique_id=1392731234 node_paths=PackedStringArray("left_panels", "right_panels") instance=ExtResource("2_0e48y")]
+position = Vector2(-10535, -112)
+scale = Vector2(35, 35)
+left_panels = [NodePath("../glass 1 left"), NodePath("../glass 2 left"), NodePath("../glass 3 left"), NodePath("../glass 4 left"), NodePath("../glass 5 left"), NodePath("../glass 6 left"), NodePath("../glass 7 left")]
+right_panels = [NodePath("../glass 1 right"), NodePath("../glass 2 right"), NodePath("../glass 3 right"), NodePath("../glass 4 right"), NodePath("../glass 5 right"), NodePath("../glass 6 right"), NodePath("../glass 7 right")]
 
-[node name="NeonMagentaGlassPlatformTile(2)6" type="Sprite2D" parent="Area2D" unique_id=1957134466]
-position = Vector2(2258.0002, 1975.9999)
-scale = Vector2(1.3213629, 1.3425412)
+[node name="glass 1 right" type="Sprite2D" parent="." unique_id=775158300]
+position = Vector2(-8466, 1927.9999)
+scale = Vector2(1.7449355, 2.1270719)
+skew = 0.45029494
 texture = ExtResource("2_epypp")
 
-[node name="NeonMagentaGlassPlatformTile(2)3" type="Sprite2D" parent="Area2D" unique_id=67838853]
-position = Vector2(-8310.895, 1543)
-scale = Vector2(1.2229333, 1.1546962)
-skew = 0.23212874
+[node name="glass 1 left" type="Sprite2D" parent="." unique_id=67838853]
+position = Vector2(-8327.5, 1450.5)
+scale = Vector2(1.2868325, 1.3052486)
 texture = ExtResource("2_epypp")
 
-[node name="NeonMagentaGlassPlatformTile(2)2" type="Sprite2D" parent="Area2D" unique_id=872287285]
-position = Vector2(-3117, 1994)
-scale = Vector2(1.1712707, 1.4364641)
+[node name="glass 3 right" type="Sprite2D" parent="." unique_id=872287285]
+position = Vector2(-3066, 1949)
 texture = ExtResource("2_epypp")
 
-[node name="NeonMagentaGlassPlatformTile(2)" type="Sprite2D" parent="Area2D" unique_id=775158300]
-position = Vector2(-8540.35, 1992.114)
-scale = Vector2(1.4898037, 1.7854577)
-skew = 0.33510315
+[node name="glass 4 left" type="Sprite2D" parent="." unique_id=1787262595]
+position = Vector2(-482, 1534)
 texture = ExtResource("2_epypp")
 
-[node name="NeonMagentaGlassPlatformTile(2)4" type="Sprite2D" parent="Area2D" unique_id=1787262595]
-position = Vector2(-499.00006, 1551)
-scale = Vector2(1.1813996, 1.4198896)
+[node name="glass 3 left" type="Sprite2D" parent="." unique_id=144207296]
+position = Vector2(-3122, 1465)
 texture = ExtResource("2_epypp")
 
-[node name="NeonMagentaGlassPlatformTile(2)7" type="Sprite2D" parent="Area2D" unique_id=157293504]
-position = Vector2(-5703, 1994.5)
-scale = Vector2(1.1869246, 1.6367403)
-skew = -0.05759597
+[node name="glass 5 right" type="Sprite2D" parent="." unique_id=1957134466]
+position = Vector2(2381, 2032)
 texture = ExtResource("2_epypp")
 
-[node name="NeonMagentaGlassPlatformTile(2)8" type="Sprite2D" parent="Area2D" unique_id=566452799]
-position = Vector2(2293, 1553.5)
-scale = Vector2(1.2697974, 1.2803867)
+[node name="glass 2 right" type="Sprite2D" parent="." unique_id=157293504]
+position = Vector2(-5624, 1921)
 texture = ExtResource("2_epypp")
 
-[node name="NeonMagentaGlassPlatformTile(2)9" type="Sprite2D" parent="Area2D" unique_id=1588984864]
-position = Vector2(-511.50006, 1991.5)
-scale = Vector2(1.2647328, 1.3577347)
+[node name="glass 5 left" type="Sprite2D" parent="." unique_id=566452799]
+position = Vector2(2270, 1520)
 texture = ExtResource("2_epypp")
 
-[node name="NeonMagentaGlassPlatformTile(2)12" type="Sprite2D" parent="Area2D" unique_id=1165133114]
-position = Vector2(4941.5, 2011)
-scale = Vector2(1.2592081, 1.2486188)
+[node name="glass 4 right" type="Sprite2D" parent="." unique_id=1588984864]
+position = Vector2(-495, 1963)
 texture = ExtResource("2_epypp")
 
-[node name="NeonMagentaGlassPlatformTile(2)11" type="Sprite2D" parent="Area2D" unique_id=1202047812]
-position = Vector2(5042, 1585)
-scale = Vector2(1.2025782, 1.218232)
+[node name="glass 2 left" type="Sprite2D" parent="." unique_id=273720855]
+position = Vector2(-5624, 1506)
 texture = ExtResource("2_epypp")
 
-[node name="NeonMagentaGlassPlatformTile(2)10" type="Sprite2D" parent="Area2D" unique_id=273720855]
-position = Vector2(-5686, 1551)
-scale = Vector2(1.1086557, 1.1243094)
+[node name="glass 6 left" type="Sprite2D" parent="." unique_id=1202047812]
+position = Vector2(5104, 1506)
 texture = ExtResource("2_epypp")
 
-[node name="NeonMagentaGlassPlatformTile(2)13" type="Sprite2D" parent="Area2D" unique_id=8843076]
-position = Vector2(7665, 1554.5)
-scale = Vector2(1.2799263, 1.1395028)
+[node name="glass 6 right" type="Sprite2D" parent="." unique_id=1165133114]
+position = Vector2(5077, 1921)
 texture = ExtResource("2_epypp")
 
-[node name="NeonMagentaGlassPlatformTile(2)14" type="Sprite2D" parent="Area2D" unique_id=1356870885]
-position = Vector2(7924.5005, 1955)
-scale = Vector2(1.3789138, 1.4502764)
+[node name="glass 7 left" type="Sprite2D" parent="." unique_id=8843076]
+position = Vector2(7609, 1639)
 texture = ExtResource("2_epypp")
 
-[node name="NeonMagentaGlassPlatformTile(2)5" type="Sprite2D" parent="Area2D" unique_id=144207296]
-position = Vector2(-3105.5, 1555)
-scale = Vector2(1.1606814, 1.2486188)
+[node name="glass 7 right" type="Sprite2D" parent="." unique_id=1356870885]
+position = Vector2(7941, 2164)
 texture = ExtResource("2_epypp")
-
-[node name="Player2" parent="Area2D/NeonMagentaGlassPlatformTile(2)5" unique_id=1392731234 instance=ExtResource("2_0e48y")]
-position = Vector2(2106.0903, -457.30536)
-scale = Vector2(30.1547, 28.030972)

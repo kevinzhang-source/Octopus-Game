@@ -12,4 +12,4 @@ func _process(delta: float) -> void:
 
 
 func _on_area_entered(area: Area2D) -> void:
-	
+	get_tree().change_scene("res://path/to/glass_bridge")
