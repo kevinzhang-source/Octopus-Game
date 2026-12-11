@@ -11,7 +11,7 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("Move_Left"):
-		if randi_range(0,1)==1:
+		if randi_range(0,3)==0:
 			queue_free()
 			left_panels[next_tile].queue_free()
 		else:
@@ -19,7 +19,7 @@ func _process(delta: float) -> void:
 			position=next_panels.position
 			next_tile+=1
 	elif Input.is_action_just_pressed("Move_Right"):
-		if randi_range(0,1)==1:
+		if randi_range(0,3)==0:
 			queue_free()
 			right_panels[next_tile].queue_free()
 		else:
