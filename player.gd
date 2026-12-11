@@ -15,7 +15,7 @@ func _process(delta: float) -> void:
 	direction.x = Input.get_axis("Move_Left", "Move_Right")
 	direction.y = Input.get_axis("Move_Front", "Move_Back")
 	if direction!=Vector2(0, 0):
-		print("I see you")
+		print("move")
 	if direction.length() > 1.0:
 		direction = direction.normalized()
 		
