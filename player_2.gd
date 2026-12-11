@@ -13,6 +13,7 @@ func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("Move_Left"):
 		if randi_range(0,1)==1:
 			queue_free()
+			left_panels[next_tile].queue_free()
 		else:
 			var next_panels=left_panels[next_tile]
 			position=next_panels.position
