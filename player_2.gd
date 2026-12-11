@@ -16,12 +16,14 @@ func _process(delta: float) -> void:
 		else:
 			var next_panels=left_panels[next_tile]
 			position=next_panels.position
+			next_tile+=1
 	elif Input.is_action_just_pressed("Move_Right"):
 		if randi_range(0,1)==1:
 			queue_free()
 		else:
-			var next_panels=left_panels[next_tile]
+			var next_panels=right_panels[next_tile]
 			position=next_panels.position
-		pass
+			next_tile+=1
+		
 		#position=Vector2(,)
 	
