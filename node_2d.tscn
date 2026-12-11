@@ -1,10 +1,12 @@
-[gd_scene format=3 uid="uid://coa6r73tftjj7"]
+[gd_scene format=3 uid="uid://c4xifaydeg2y8"]
 
 [ext_resource type="Texture2D" uid="uid://b1dpgykvfn8b" path="res://b23317b6-7377-46c1-882f-ba1e13d28085.png" id="1_0e48y"]
 [ext_resource type="PackedScene" uid="uid://bwg31q5axuvm4" path="res://player_2.tscn" id="2_0e48y"]
 [ext_resource type="Texture2D" uid="uid://b1us2a0ic3wj2" path="res://Neon Magenta Glass Platform Tile (2).png" id="2_epypp"]
 
 [node name="Glass Bridge" type="Node2D" unique_id=1442340976]
+position = Vector2(577, 327)
+scale = Vector2(0.05093885, 0.05093885)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=406500741]
 position = Vector2(14, 102)
@@ -12,7 +14,8 @@ scale = Vector2(13.660289, 14.088737)
 texture = ExtResource("1_0e48y")
 
 [node name="Player2" parent="." unique_id=1392731234 node_paths=PackedStringArray("left_panels", "right_panels") instance=ExtResource("2_0e48y")]
-position = Vector2(-10535, -112)
+z_index = 1
+position = Vector2(-10463.527, 1452.722)
 scale = Vector2(35, 35)
 left_panels = [NodePath("../glass 1 left"), NodePath("../glass 2 left"), NodePath("../glass 3 left"), NodePath("../glass 4 left"), NodePath("../glass 5 left"), NodePath("../glass 6 left"), NodePath("../glass 7 left")]
 right_panels = [NodePath("../glass 1 right"), NodePath("../glass 2 right"), NodePath("../glass 3 right"), NodePath("../glass 4 right"), NodePath("../glass 5 right"), NodePath("../glass 6 right"), NodePath("../glass 7 right")]

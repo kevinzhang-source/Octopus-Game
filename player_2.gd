@@ -10,13 +10,13 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	if Input.is_action_just_pressed("Jump_Left(Glass Bridge)"):
+	if Input.is_action_just_pressed("Move_Left"):
 		if randi_range(0,1)==1:
 			queue_free()
 		else:
 			var next_panels=left_panels[next_tile]
 			position=next_panels.position
-	elif Input.is_action_just_pressed("Jump_Right"):
+	elif Input.is_action_just_pressed("Move_Right"):
 		pass
 		#position=Vector2(,)
 	
