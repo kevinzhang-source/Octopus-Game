@@ -8,6 +8,7 @@
 [node name="Tug Of War" type="Node2D" unique_id=326502525 groups=["Player"]]
 scale = Vector2(1, 1.0051808)
 script = ExtResource("1_7wbym")
+metadata/_edit_horizontal_guides_ = [305.0]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2125749975]
 position = Vector2(573.1, 320.3392)
@@ -20,4 +21,4 @@ scale = Vector2(0.36646235, 0.48044702)
 texture = ExtResource("3_hspvn")
 
 [node name="Player3" parent="." unique_id=1062907239 instance=ExtResource("4_e6hnd")]
-position = Vector2(-257, 28.850533)
+position = Vector2(-336, 36.809296)

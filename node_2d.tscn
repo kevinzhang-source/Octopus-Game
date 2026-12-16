@@ -27,23 +27,24 @@ skew = 0.45029494
 texture = ExtResource("2_epypp")
 
 [node name="glass 1 left" type="Sprite2D" parent="." unique_id=67838853]
-position = Vector2(-8327.5, 1450.5)
-scale = Vector2(1.2868325, 1.3052486)
+position = Vector2(-8239.098, 1433.0908)
+scale = Vector2(1.3682343, 1.2472978)
 texture = ExtResource("2_epypp")
 
 [node name="glass 3 right" type="Sprite2D" parent="." unique_id=872287285]
-position = Vector2(-3072.3108, 1933.6908)
-scale = Vector2(1.2382592, 1.6540248)
+position = Vector2(-2964.339, 1923.8754)
+scale = Vector2(1.6901788, 1.9251783)
 texture = ExtResource("2_epypp")
 
 [node name="glass 4 left" type="Sprite2D" parent="." unique_id=1787262595]
-position = Vector2(-431.8906, 1501.8008)
-scale = Vector2(1.2834514, 1.2201825)
+position = Vector2(-459.38278, 1462.5378)
+scale = Vector2(1.2834514, 1.423365)
+skew = -0.61086524
 texture = ExtResource("2_epypp")
 
 [node name="glass 3 left" type="Sprite2D" parent="." unique_id=144207296]
-position = Vector2(-3091.943, 1482.1696)
-scale = Vector2(1.2201823, 1.2744136)
+position = Vector2(-3062.4958, 1413.4598)
+scale = Vector2(1.3376814, 1.4642196)
 texture = ExtResource("2_epypp")
 
 [node name="glass 5 right" type="Sprite2D" parent="." unique_id=1957134466]
@@ -52,8 +53,9 @@ scale = Vector2(1.2292205, 1.5184495)
 texture = ExtResource("2_epypp")
 
 [node name="glass 2 right" type="Sprite2D" parent="." unique_id=157293504]
-position = Vector2(-5653.838, 1933.6909)
-scale = Vector2(1.211144, 1.8167156)
+position = Vector2(-6072.747, 1953.3224)
+scale = Vector2(1.7444634, 3.2302496)
+skew = 1.033235
 texture = ExtResource("2_epypp")
 
 [node name="glass 5 left" type="Sprite2D" parent="." unique_id=566452799]
@@ -62,13 +64,15 @@ scale = Vector2(1.247298, 1.2472985)
 texture = ExtResource("2_epypp")
 
 [node name="glass 4 right" type="Sprite2D" parent="." unique_id=1588984864]
-position = Vector2(-451.5215, 1992.5853)
-scale = Vector2(1.2472978, 1.6540266)
+position = Vector2(-119.35511, 1914.0597)
+scale = Vector2(1.4867135, 3.198432)
+skew = -0.94596845
 texture = ExtResource("2_epypp")
 
 [node name="glass 2 left" type="Sprite2D" parent="." unique_id=273720855]
-position = Vector2(-5663.654, 1452.722)
-scale = Vector2(1.184029, 1.2472976)
+position = Vector2(-5605.048, 1433.0911)
+scale = Vector2(1.4717618, 1.8431118)
+skew = 0.4223697
 texture = ExtResource("2_epypp")
 
 [node name="glass 6 left" type="Sprite2D" parent="." unique_id=1202047812]
