@@ -60,6 +60,7 @@ shape = SubResource("WorldBoundaryShape2D_6s5en")
 [node name="Wall_beginning" type="CollisionShape2D" parent="StaticBody2D" unique_id=744347696]
 shape = SubResource("WorldBoundaryShape2D_sjbvo")
 
+[node name="Timer" type="Timer" parent="." unique_id=2023961236]
 [node name="finish line" type="Area2D" parent="." unique_id=2991195]
 script = ExtResource("5_hq2p2")
 

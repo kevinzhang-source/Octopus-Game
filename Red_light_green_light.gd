@@ -1,5 +1,9 @@
 extends Node2D
+
+var red_light := false
+
 var Red_light:=false
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
