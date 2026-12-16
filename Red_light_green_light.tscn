@@ -21,7 +21,7 @@ normal = Vector2(-0.98994946, 0.14142136)
 distance = -650.0
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0ll1o"]
-size = Vector2(1156, 26)
+size = Vector2(1021, 26)
 
 [node name="Background" type="Node2D" unique_id=1810771759]
 script = ExtResource("1_b1m5k")
@@ -41,6 +41,8 @@ texture = ExtResource("4_6s5en")
 
 [node name="player" parent="." unique_id=838024508 instance=ExtResource("5_im1pj")]
 position = Vector2(619, 610)
+can_sleep = false
+lock_rotation = true
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=581517767]
 
@@ -62,7 +64,8 @@ shape = SubResource("WorldBoundaryShape2D_sjbvo")
 script = ExtResource("5_hq2p2")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="finish line" unique_id=496892505]
-position = Vector2(568, 163)
+position = Vector2(575.5, 163)
 shape = SubResource("RectangleShape2D_0ll1o")
 
 [connection signal="area_entered" from="finish line" to="finish line" method="_on_area_entered"]
+[connection signal="body_entered" from="finish line" to="finish line" method="_on_body_entered"]
