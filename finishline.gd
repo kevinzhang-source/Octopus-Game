@@ -11,5 +11,9 @@ func _process(delta: float) -> void:
 	pass
 
 
-func _on_area_entered(area: Area2D) -> void:
-	get_tree().change_scene("res://path/to/glass_bridge")
+
+	
+
+
+func _on_body_entered(body: Node2D) -> void:
+	get_tree().change_scene_to_file("res://node_2d.tscn") # Replace with function body.

@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dt4g1i4rqdnlt" path="res://Red_light_green_light.gd" id="1_b1m5k"]
 [ext_resource type="Texture2D" uid="uid://b3j20lvpa0a7v" path="res://d3f2786f-1a11-4a80-aba1-c7fa5e168221.png" id="2_im1pj"]
 [ext_resource type="Texture2D" uid="uid://busm4qap7rta8" path="res://dbbd2ea6-1982-4129-9aa3-10492da0b559-Photoroom.png" id="4_6s5en"]
+[ext_resource type="Texture2D" uid="uid://db6mk8id3b1ta" path="res://2e1198b5-c697-42d2-900b-acd1ea20d379.png" id="4_hq2p2"]
 [ext_resource type="Script" uid="uid://dga8ipwc7jeqi" path="res://finishline.gd" id="5_hq2p2"]
 [ext_resource type="PackedScene" uid="uid://todeh1k46uhp" path="res://player.tscn" id="5_im1pj"]
 
@@ -21,10 +22,13 @@ normal = Vector2(-0.98994946, 0.14142136)
 distance = -650.0
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0ll1o"]
-size = Vector2(1114, 28)
+size = Vector2(1021, 26)
 
-[node name="Background" type="Node2D" unique_id=1810771759]
+[node name="Background" type="Node2D" unique_id=1810771759 node_paths=PackedStringArray("forward", "backward", "timer")]
 script = ExtResource("1_b1m5k")
+forward = NodePath("Girl_forward")
+backward = NodePath("Girl_backward")
+timer = NodePath("Timer")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=860100158]
 position = Vector2(575.99994, 323.49997)
@@ -35,14 +39,19 @@ metadata/_edit_lock_ = true
 [node name="Light" type="Sprite2D" parent="." unique_id=90883248]
 
 [node name="Girl_forward" type="Sprite2D" parent="." unique_id=2078222714]
-position = Vector2(570, 82)
+visible = false
+position = Vector2(574, 86.00003)
 scale = Vector2(0.175, 0.175)
 texture = ExtResource("4_6s5en")
 
+[node name="Girl_backward" type="Sprite2D" parent="." unique_id=1332260369]
+position = Vector2(573, 91.99999)
+scale = Vector2(0.14189449, 0.12760417)
+texture = ExtResource("4_hq2p2")
+
 [node name="player" parent="." unique_id=838024508 instance=ExtResource("5_im1pj")]
 position = Vector2(619, 610)
-mass = 1000.0
-gravity_scale = 27.5
+can_sleep = false
 lock_rotation = true
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=581517767]
@@ -68,7 +77,9 @@ autostart = true
 script = ExtResource("5_hq2p2")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="finish line" unique_id=496892505]
-position = Vector2(589, 164)
+position = Vector2(575.5, 163)
 shape = SubResource("RectangleShape2D_0ll1o")
 
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
 [connection signal="area_entered" from="finish line" to="finish line" method="_on_area_entered"]
+[connection signal="body_entered" from="finish line" to="finish line" method="_on_body_entered"]
