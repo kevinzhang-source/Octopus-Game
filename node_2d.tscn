@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://coa6r73tftjj7"]
+
+[ext_resource type="Texture2D" uid="uid://b1dpgykvfn8b" path="res://b23317b6-7377-46c1-882f-ba1e13d28085.png" id="1_0e48y"]
+[ext_resource type="PackedScene" uid="uid://bwg31q5axuvm4" path="res://player_2.tscn" id="2_0e48y"]
+[ext_resource type="Texture2D" uid="uid://b1us2a0ic3wj2" path="res://Neon Magenta Glass Platform Tile (2).png" id="2_epypp"]
+
+[node name="Glass Bridge" type="Node2D" unique_id=1442340976]
+position = Vector2(577, 327)
+scale = Vector2(0.05093885, 0.05093885)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=406500741]
+position = Vector2(14, 102)
+scale = Vector2(13.660289, 14.088737)
+texture = ExtResource("1_0e48y")
+
+[node name="Player2" parent="." unique_id=1392731234 node_paths=PackedStringArray("left_panels", "right_panels") instance=ExtResource("2_0e48y")]
+z_index = 1
+position = Vector2(-10463.527, 1452.722)
+scale = Vector2(35, 35)
+left_panels = [NodePath("../glass 1 left"), NodePath("../glass 2 left"), NodePath("../glass 3 left"), NodePath("../glass 4 left"), NodePath("../glass 5 left"), NodePath("../glass 6 left"), NodePath("../glass 7 left")]
+right_panels = [NodePath("../glass 1 right"), NodePath("../glass 2 right"), NodePath("../glass 3 right"), NodePath("../glass 4 right"), NodePath("../glass 5 right"), NodePath("../glass 6 right"), NodePath("../glass 7 right")]
+
+[node name="glass 1 right" type="Sprite2D" parent="." unique_id=775158300]
+position = Vector2(-8466, 1927.9999)
+scale = Vector2(1.7449355, 2.1270719)
+skew = 0.45029494
+texture = ExtResource("2_epypp")
+
+[node name="glass 1 left" type="Sprite2D" parent="." unique_id=67838853]
+position = Vector2(-8327.5, 1450.5)
+scale = Vector2(1.2868325, 1.3052486)
+texture = ExtResource("2_epypp")
+
+[node name="glass 3 right" type="Sprite2D" parent="." unique_id=872287285]
+position = Vector2(-3072.3108, 1933.6908)
+scale = Vector2(1.2382592, 1.6540248)
+texture = ExtResource("2_epypp")
+
+[node name="glass 4 left" type="Sprite2D" parent="." unique_id=1787262595]
+position = Vector2(-431.8906, 1501.8008)
+scale = Vector2(1.2834514, 1.2201825)
+texture = ExtResource("2_epypp")
+
+[node name="glass 3 left" type="Sprite2D" parent="." unique_id=144207296]
+position = Vector2(-3091.943, 1482.1696)
+scale = Vector2(1.2201823, 1.2744136)
+texture = ExtResource("2_epypp")
+
+[node name="glass 5 right" type="Sprite2D" parent="." unique_id=1957134466]
+position = Vector2(2277.2407, 1963.1385)
+scale = Vector2(1.2292205, 1.5184495)
+texture = ExtResource("2_epypp")
+
+[node name="glass 2 right" type="Sprite2D" parent="." unique_id=157293504]
+position = Vector2(-5653.838, 1933.6909)
+scale = Vector2(1.211144, 1.8167156)
+texture = ExtResource("2_epypp")
+
+[node name="glass 5 left" type="Sprite2D" parent="." unique_id=566452799]
+position = Vector2(2277.241, 1531.2476)
+scale = Vector2(1.247298, 1.2472985)
+texture = ExtResource("2_epypp")
+
+[node name="glass 4 right" type="Sprite2D" parent="." unique_id=1588984864]
+position = Vector2(-451.5215, 1992.5853)
+scale = Vector2(1.2472978, 1.6540266)
+texture = ExtResource("2_epypp")
+
+[node name="glass 2 left" type="Sprite2D" parent="." unique_id=273720855]
+position = Vector2(-5663.654, 1452.722)
+scale = Vector2(1.184029, 1.2472976)
+texture = ExtResource("2_epypp")
+
+[node name="glass 6 left" type="Sprite2D" parent="." unique_id=1202047812]
+position = Vector2(4910.9033, 1521.4323)
+scale = Vector2(1.1778054, 1.1659524)
+texture = ExtResource("2_epypp")
+
+[node name="glass 6 right" type="Sprite2D" parent="." unique_id=1165133114]
+position = Vector2(4947.108, 1972.9535)
+scale = Vector2(1.2472988, 1.5455642)
+texture = ExtResource("2_epypp")
+
+[node name="glass 7 left" type="Sprite2D" parent="." unique_id=8843076]
+position = Vector2(7675.8574, 1521.407)
+scale = Vector2(1.3662312, 1.3936745)
+skew = -0.50440013
+texture = ExtResource("2_epypp")
+
+[node name="glass 7 right" type="Sprite2D" parent="." unique_id=1356870885]
+position = Vector2(7835.9795, 1972.954)
+scale = Vector2(1.5580919, 1.7456236)
+skew = -0.4834562
+texture = ExtResource("2_epypp")

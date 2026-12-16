@@ -1,7 +1,8 @@
 extends Area2D
 
 @export var left_panels : Array[Node]
-
+@export var right_panels : Array[Node]
+var next_tile:=0
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.
@@ -9,9 +10,22 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	pass
-	#if Input.action_press("Jump_Left(Glass Bridge)"):
-		#position=Vector2(,)
-	#elif Input.action_press("Jump_Right"):
+	if Input.is_action_just_pressed("Move_Left"):
+		if randi_range(0,3)==0:
+			queue_free()
+			left_panels[next_tile].queue_free()
+		else:
+			var next_panels=left_panels[next_tile]
+			position=next_panels.position
+			next_tile+=1
+	elif Input.is_action_just_pressed("Move_Right"):
+		if randi_range(0,3)==0:
+			queue_free()
+			right_panels[next_tile].queue_free()
+		else:
+			var next_panels=right_panels[next_tile]
+			position=next_panels.position
+			next_tile+=1
+		
 		#position=Vector2(,)
 	

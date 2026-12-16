@@ -14,8 +14,8 @@ func _process(delta: float) -> void:
 	var direction := Vector2(0, 0)
 	direction.x = Input.get_axis("Move_Left", "Move_Right")
 	direction.y = Input.get_axis("Move_Front", "Move_Back")
-	if direction!=Vector2(0, 0):
-		print("I See You")
+	if direction!=Vector2(0, 0)and get_tree().current_scene.Red_light:
+		queue_free()
 	if direction.length() > 1.0:
 		direction = direction.normalized()
 		
