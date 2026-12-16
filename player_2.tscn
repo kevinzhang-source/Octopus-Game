@@ -17,3 +17,5 @@ shape = SubResource("RectangleShape2D_wtcfe")
 position = Vector2(-2, -38.000008)
 scale = Vector2(0.053225808, 0.07413247)
 texture = ExtResource("2_8xjnt")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1919524586]
