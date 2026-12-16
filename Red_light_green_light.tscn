@@ -21,7 +21,7 @@ normal = Vector2(-0.98994946, 0.14142136)
 distance = -650.0
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0ll1o"]
-size = Vector2(1156, 26)
+size = Vector2(1114, 28)
 
 [node name="Background" type="Node2D" unique_id=1810771759]
 script = ExtResource("1_b1m5k")
@@ -34,13 +34,16 @@ metadata/_edit_lock_ = true
 
 [node name="Light" type="Sprite2D" parent="." unique_id=90883248]
 
-[node name="Girl" type="Sprite2D" parent="." unique_id=2078222714]
+[node name="Girl_forward" type="Sprite2D" parent="." unique_id=2078222714]
 position = Vector2(570, 82)
 scale = Vector2(0.175, 0.175)
 texture = ExtResource("4_6s5en")
 
 [node name="player" parent="." unique_id=838024508 instance=ExtResource("5_im1pj")]
 position = Vector2(619, 610)
+mass = 1000.0
+gravity_scale = 27.5
+lock_rotation = true
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=581517767]
 
@@ -59,11 +62,13 @@ shape = SubResource("WorldBoundaryShape2D_6s5en")
 shape = SubResource("WorldBoundaryShape2D_sjbvo")
 
 [node name="Timer" type="Timer" parent="." unique_id=2023961236]
+autostart = true
+
 [node name="finish line" type="Area2D" parent="." unique_id=2991195]
 script = ExtResource("5_hq2p2")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="finish line" unique_id=496892505]
-position = Vector2(568, 163)
+position = Vector2(589, 164)
 shape = SubResource("RectangleShape2D_0ll1o")
 
 [connection signal="area_entered" from="finish line" to="finish line" method="_on_area_entered"]
